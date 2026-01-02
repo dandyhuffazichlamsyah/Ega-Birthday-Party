@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎂 UNDANGAN ULTAH EGA RAMZIAN - 23 Januari 🎉</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@400;700&family=Fredoka:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <!-- Background Music - Selamat Tiga Puluh, Ega by dandyhigame52 -->
+    <audio id="bgMusic" loop>
+        <source src="https://cdn.ai-music-generator.ai/ODEzOWU4YmMtMjZiOC00ZWFhLWE0ODktOGNkZjBmZThhODBh.mp3"
+            type="audio/mpeg">
+    </audio>
+
+    <!-- Music Toggle Button -->
+    <button id="musicBtn" class="music-btn glass-effect" onclick="toggleMusic()">
+        <span id="musicIcon">🔇</span>
+        <span id="musicText">Nyalakan Musik</span>
+    </button>
+
+    <!-- Confetti Canvas -->
+    <canvas id="confetti"></canvas>
+
+    <!-- Header Section -->
+    <header class="hero-section">
+        <div class="floating-emojis">
+            <span class="emoji bounce-1">🎈</span>
+            <span class="emoji bounce-2">🎂</span>
+            <span class="emoji bounce-3">🎁</span>
+            <span class="emoji bounce-4">🥳</span>
+            <span class="emoji bounce-5">🎊</span>
+        </div>
+
+        <div class="hero-content">
+            <div class="profile-container">
+                <img src="assets/images/ega-pict.png" alt="Ega Ramzian" class="profile-photo pulse">
+                <img src="assets/images/prabowo_birthday.png" alt="Prabowo Ultah" class="prabowo-corner wiggle">
+            </div>
+            <h1 class="title-main rainbow-text">UNDANGAN ULTAH</h1>
+            <h2 class="nama-birthday shake">✨ EGA RAMZIAN ✨</h2>
+            <div class="tanggal-box pulse">
+                <span class="tanggal">23 JANUARI 2026</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Prabowo Quote Section -->
+    <section class="quote-section">
+        <div class="quote-card glass-effect">
+            <img src="assets/images/prabowo_pointing.png" alt="Prabowo Pointing" class="prabowo-small float">
+            <div class="quote-bubble">
+                <p class="quote-text">"Nanti kalau TIDAK DATANG ke ultahnya Ega..."</p>
+                <p class="quote-text highlight">"NASI UDUKNYA DIAMBIL YANG LAIN! 🍚"</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Daftar Tamu Section -->
+    <section class="tamu-section">
+        <h2 class="section-title blink">🎭 YANG WAJIB HADIR 🎭</h2>
+        <p class="subtitle">(Kalau gak hadir, siap-siap di jogetin Prabowo!)</p>
+
+        <div class="tamu-grid">
+            <div class="tamu-card glass-effect wobble">
+                <span class="tamu-emoji">🎂</span>
+                <h3>Ega Ramzian</h3>
+                <p class="tamu-role">Yang Berulang Tahun</p>
+                <p class="tamu-note">WAJIB HADIR! Ini pesta kamu woy! 😂</p>
+            </div>
+
+            <div class="tamu-card glass-effect wobble">
+                <span class="tamu-emoji">👑</span>
+                <h3>Bagus Prasetyo</h3>
+                <p class="tamu-role">Tamu VVIP</p>
+                <p class="tamu-note">Siap-siap joget gemoy! 💃</p>
+            </div>
+
+            <div class="tamu-card glass-effect wobble">
+                <span class="tamu-emoji">🚀</span>
+                <h3>Dandy Huffaz</h3>
+                <p class="tamu-role">Tamu VVIP</p>
+                <p class="tamu-note">Siap-siap joget gemoy! 💃</p>
+            </div>
+
+            <div class="tamu-card glass-effect wobble">
+                <span class="tamu-emoji">🌟</span>
+                <h3>Wulan</h3>
+                <p class="tamu-role">Tamu VVIP</p>
+                <p class="tamu-note">Bring your best smile! 😄</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Joget Gemoy Section -->
+    <section class="joget-section">
+        <img src="assets/images/prabowo_dance.png" alt="Prabowo Dance" class="prabowo-dance spin-slow">
+        <div class="joget-content">
+            <h2 class="joget-title neon-text">DRESS CODE:</h2>
+            <p class="dress-code rainbow-bg">BEBAS TAPI SIAP JOGET! 🕺💃</p>
+            <p class="joget-warning blink">⚠️ Yang gak bisa joget, tetap wajib joget! ⚠️</p>
+        </div>
+    </section>
+
+    <!-- Social Media Section -->
+    <section class="social-section">
+        <h2 class="section-title">📱 STALKING YANG ULTAH 📱</h2>
+        <div class="social-links">
+            <a href="https://www.youtube.com/@egaramzian10" target="_blank" class="social-btn youtube glass-effect">
+                <span class="social-icon">▶️</span>
+                <span>YouTube</span>
+            </a>
+            <a href="https://www.facebook.com/ega.ramzian?locale=id_ID" target="_blank"
+                class="social-btn facebook glass-effect">
+                <span class="social-icon">📘</span>
+                <span>Facebook</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location-section">
+        <h2 class="section-title glow">📍 LOKASI PESTA 📍</h2>
+        <div class="location-card glass-effect">
+            <h3 class="location-name">🏠 Ega House Cabang Jaktim 🏠</h3>
+            <p class="location-note">(Rumahnya yang ultah, jadi gak usah nyasar!)</p>
+
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d247.84342062132967!2d106.85781131977605!3d-6.329884630132588!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69ed0033191be9%3A0xb1bb741a2e978311!2sEga%20House%20Cabang%20Jaktim!5e0!3m2!1sid!2sid!4v1767373512168!5m2!1sid!2sid"
+                    width="100%" height="350" style="border:0; border-radius: 15px;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+
+            <a href="https://maps.google.com/?q=-6.329884630132588,106.85781131977605" target="_blank"
+                class="btn-directions pulse">
+                🗺️ BUKA DI GOOGLE MAPS 🗺️
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer Quote -->
+    <section class="footer-section">
+        <div class="footer-quote glass-effect">
+            <img src="assets/images/prabowo_pointing.png" alt="Prabowo" class="prabowo-footer wiggle">
+            <div class="footer-text">
+                <p class="final-quote">"YANG PENTING HADIR..."</p>
+                <p class="final-quote highlight">"BAWA PERUT KOSONG DAN DUIT ANGPAO!" 💸🤣</p>
+            </div>
+        </div>
+
+        <div class="countdown-section">
+            <h3 class="countdown-title">⏰ HITUNG MUNDUR ⏰</h3>
+            <div id="countdown" class="countdown-timer">
+                <div class="time-box glass-effect">
+                    <span id="days" class="time-number">00</span>
+                    <span class="time-label">Hari</span>
+                </div>
+                <div class="time-box glass-effect">
+                    <span id="hours" class="time-number">00</span>
+                    <span class="time-label">Jam</span>
+                </div>
+                <div class="time-box glass-effect">
+                    <span id="minutes" class="time-number">00</span>
+                    <span class="time-label">Menit</span>
+                </div>
+                <div class="time-box glass-effect">
+                    <span id="seconds" class="time-number">00</span>
+                    <span class="time-label">Detik</span>
+                </div>
+            </div>
+        </div>
+
+        <p class="copyright">Made with ❤️ dan banyak meme 🤣</p>
+    </section>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
